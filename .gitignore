@@ -1,0 +1,12 @@
+    # Streamlit temporary files
+.streamlit/
+*.pyc
+__pycache__/
+
+# Excel data files (stored in Google Sheets now)
+*.xlsx
+
+# Environment files
+.env
+venv/
+env/
